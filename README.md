@@ -24,7 +24,7 @@ The Applications app lists the same catalog under Available, and installs, updat
 from it.
 
 Unauthenticated, GitHub allows 60 API requests an hour per address. Reading the catalog costs one
-request per 100 releases, an unchanged catalog costs none, and downloads do not go through the API.
+request per 100 releases, also when nothing in it changed, and downloads do not go through the API.
 A source can be given a token to raise the limit, in Applications' sources.
 
 ## What a release is
